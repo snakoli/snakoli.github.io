@@ -2,7 +2,7 @@
 // to the web app's /exec URL. Apps Script answers without CORS headers, so the
 // request is sent "no-cors" and a sent request counts as success.
 (function () {
-  var ENDPOINT = ""; // https://script.google.com/macros/s/<deployment id>/exec
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbxfV5Xuf_bZNPLLuG6hEQXDbqu8xAXFgy_3mpDqe8y5wIvhcTPofC9XvHLBbNNViL4b/exec"; // tools/waitlist/ (Apps Script web app, "Website waitlist v1")
   var started = Date.now();
   var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   document.querySelectorAll("form.waitlist").forEach(function (form) {
